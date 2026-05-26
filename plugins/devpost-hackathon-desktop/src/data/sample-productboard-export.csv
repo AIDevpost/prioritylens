@@ -1,0 +1,9 @@
+Feature Name,Description,Status,Customer Requests,Organization Value,RICE Reach,RICE Impact,RICE Confidence,RICE Effort,Effort Size
+AI insights summary,"Summarize high-volume feedback into clear opportunity themes",Discovery,48,910000,800,3,0.82,5,M
+Bulk permissions cleanup,"Let admins audit and resolve permission drift across workspaces",Planned,26,1250000,420,2.5,0.74,8,L
+Prioritization dashboard,"Rank product work by requests, org value, RICE, and capacity",Discovery,35,980000,600,3,0.78,4,M
+Salesforce account signal sync,"Bring ARR and segment fields into product planning views",Backlog,18,1600000,300,2,0.65,8,L
+In-app roadmap digest,"Send stakeholders a weekly personalized roadmap update",Backlog,22,620000,380,1.5,0.72,3,S
+Enterprise audit export,"Export compliance activity for enterprise customers",Planned,15,1420000,260,2,0.7,5,M
+Slack request intake,"Capture feature requests from Slack and deduplicate them",Discovery,41,740000,520,2.5,0.76,3,S
+Customer impact timeline,"Show when requested items move through roadmap stages",Backlog,29,870000,460,2,0.68,4,M

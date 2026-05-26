@@ -1,0 +1,77 @@
+:root {
+  color: #172026;
+  background: #f5f7fb;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, select { font: inherit; }
+button, .upload-button {
+  border: 1px solid #b9c5d0;
+  background: #ffffff;
+  color: #16242d;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+button:hover, .upload-button:hover { border-color: #2563eb; }
+
+.app-shell { width: min(1440px, calc(100% - 32px)); margin: 0 auto; padding: 24px 0 48px; }
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-start;
+  padding: 28px 0 18px;
+  border-bottom: 1px solid #d8e0e7;
+}
+.eyebrow { margin: 0 0 8px; color: #2563eb; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0; }
+h1 { margin: 0; font-size: 42px; line-height: 1.05; }
+.lede { max-width: 760px; color: #53616c; font-size: 17px; line-height: 1.5; }
+.hero-actions { display: flex; gap: 10px; align-items: center; padding-top: 8px; }
+.upload-button { position: relative; display: inline-flex; align-items: center; overflow: hidden; background: #2563eb; color: white; border-color: #2563eb; }
+.upload-button input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.alert, .warning { color: #9a3412; }
+.alert { margin-top: 16px; padding: 12px 14px; background: #ffedd5; border: 1px solid #fdba74; border-radius: 8px; }
+.success { color: #166534; font-weight: 700; }
+.empty-state, .mapping-panel, .toolbar, .panel, .stats-grid article {
+  background: #ffffff;
+  border: 1px solid #d8e0e7;
+  border-radius: 8px;
+}
+.empty-state { margin-top: 20px; padding: 48px; text-align: center; }
+.empty-state p { color: #53616c; max-width: 620px; margin: 0 auto; line-height: 1.5; }
+.mapping-panel { margin-top: 20px; padding: 18px 20px; display: flex; justify-content: space-between; gap: 18px; align-items: center; }
+.mapping-panel h2, .panel h2 { margin: 0 0 8px; font-size: 18px; }
+.mapping-panel p { margin: 0; color: #53616c; }
+.toolbar { margin-top: 14px; padding: 14px; display: flex; gap: 14px; align-items: end; flex-wrap: wrap; }
+.toolbar label { display: grid; gap: 6px; color: #53616c; font-size: 13px; font-weight: 700; }
+.toolbar select, .toolbar input { min-height: 40px; border: 1px solid #b9c5d0; border-radius: 8px; padding: 8px 10px; background: white; }
+.stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+.stats-grid article { padding: 18px; }
+.stats-grid span { display: block; font-size: 28px; font-weight: 800; color: #172026; }
+.stats-grid p { margin: 4px 0 0; color: #53616c; }
+.dashboard-grid { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(320px, 0.8fr); gap: 14px; margin-top: 14px; align-items: start; }
+.lower-grid { grid-template-columns: minmax(320px, 0.8fr) minmax(0, 1.2fr); }
+.panel { padding: 18px; min-width: 0; }
+.table-panel { overflow: hidden; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { text-align: left; color: #53616c; font-size: 12px; padding: 10px 8px; border-bottom: 1px solid #d8e0e7; }
+td { padding: 12px 8px; border-bottom: 1px solid #edf1f5; vertical-align: top; }
+tr { cursor: pointer; }
+tr.selected { background: #eff6ff; }
+td small { display: block; margin-top: 3px; color: #64748b; }
+.detail-panel h3 { margin: 8px 0; }
+.detail-panel p, .detail-panel li { color: #53616c; line-height: 1.45; }
+.capacity-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.capacity-list li { display: flex; justify-content: space-between; gap: 12px; border: 1px solid #d8e0e7; border-radius: 8px; padding: 12px; }
+.capacity-list .fits { background: #f0fdf4; }
+.capacity-list .misses { background: #fff7ed; }
+.chart-panel { min-height: 330px; }
+
+@media (max-width: 900px) {
+  .hero, .mapping-panel { flex-direction: column; }
+  .stats-grid, .dashboard-grid, .lower-grid { grid-template-columns: 1fr; }
+  h1 { font-size: 34px; }
+}
